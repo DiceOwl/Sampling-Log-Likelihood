@@ -1,0 +1,9 @@
+.aider*
+*__pycache__*
+.venv*
+.vscode*
+config.json
+*.log
+.env
+datasets*
+*.npz
